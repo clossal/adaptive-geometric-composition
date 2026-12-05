@@ -1,0 +1,17 @@
+{
+  "container_mm": [300, 200],
+  "minimum_pair_clearance_mm": 3,
+  "minimum_edge_clearance_mm": 3,
+  "fixed_inventory": {
+    "opennest_collision": {"placed": 22, "requested": 22, "utilization_percent": 58.969100779793656, "minimum_pair_mm": 3.00731616916769, "minimum_edge_mm": 3.011215224321013, "runtime_seconds_local": 14.84, "close_same_family_pairs": 13},
+    "gonesting_ai_smart_rotation": {"placed": 22, "requested": 22, "utilization_percent": 58.96910077979365, "minimum_pair_mm": 3.0010004451375, "minimum_edge_mm": 3.000502012400812, "runtime_seconds_vendor_reported": 23, "close_same_family_pairs": 23},
+    "custom_collision_v2_shown_in_video": {"placed": 22, "requested": 22, "utilization_percent": 58.96910077979365, "minimum_pair_mm": 3.01561771565992, "minimum_edge_mm": 3.0060228277167482, "runtime_seconds_local": 14.809211093001068},
+    "custom_collision_v3_later_variant": {"placed": 22, "requested": 22, "utilization_percent": 58.96910077979365, "minimum_pair_mm_rounded": 3.0046, "minimum_edge_mm_rounded": 3.0128, "runtime_seconds_local_rounded": 15.62, "close_same_family_pairs": 10}
+  },
+  "adaptive_progression": {
+    "initial": {"placed": 24, "utilization_percent": 59.814146646507545, "total_search_runtime_seconds": 51.714760218001175},
+    "geometry_driven_insertion": {"placed": 25, "utilization_percent": 60.77550359442357, "additional_runtime_seconds": 16.199},
+    "joint_regional_refinement": {"placed": 25, "families": 8, "utilization_percent": 63.24718823667194, "minimum_pair_mm": 3.008565745207011, "minimum_edge_mm": 3.0051249053312006, "runtime_seconds": 68.15855298099996, "changed_instances": 7, "unchanged_instances": 18}
+  },
+  "sources": ["commercial_benchmark/comparison.json", "composition_distribution/custom_collision_v2/custom_collision.json", "composition_distribution/CUSTOM_COLLISION.md", "composition_distribution/adaptive_free_family/placement.json", "composition_distribution/GEOMETRY_ADAPTIVE_RESULT.md", "composition_distribution/local_joint_refinement_20261204/comparison.json", "composition_distribution/local_joint_refinement_20261204/validation.json"]
+}
