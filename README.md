@@ -2,9 +2,11 @@
 
 ![Final adaptive composition in the illustrative 3D presentation](assets/cover.png)
 
-An independent computational-geometry project inspired by arranging irregular physical products in a fixed gift box. The cookie silhouettes are the application example; the engineering problem is to select, size, orient and place irregular contours while respecting physical dimensions and clearance. This is a research prototype, not a completed client contract or deployed manufacturing product.
+I wanted to see where one more irregular piece could fit in the same gift box while keeping the required clearance. A patch of empty space was only useful if one of the eight outlines could actually occupy it. I tested that by moving, rotating and resizing pieces within their allowed bounds.
 
-The [38-second demonstration](assets/demonstration.mp4) and [interactive comparison](viewer/) reconstruct **saved validated arrangements**. Entrance and between-result animations are illustrative, not a live solver replay; interpolated frames are not independently clearance-validated.
+This independent research prototype uses cookie silhouettes. It was not a client delivery or a manufacturing deployment. [Explore the case study](https://clossal.dev/case-study-cookie-nesting).
+
+The 38-second demonstration and interactive comparison reconstruct **saved validated arrangements**. Entrance and between-result animations are illustrative, not a live solver replay; interpolated frames are not independently clearance-validated.
 
 ## Engineering problem
 
@@ -22,7 +24,6 @@ Conventional fixed-inventory nesting asks where a prescribed set of 22 fixed-siz
 
 The earlier customized layout shown in the comparison animation is a **different saved variant** from the later family-interleaved result in the table. Its independent validation reports 22/22 placed, 58.9691% utilization, 3.016 / 3.006 mm minimum pair/edge gaps and 14.81 s in its placement record. See [methodology](benchmarks/methodology.md) and [machine-readable summary](benchmarks/results.json).
 
-![Four saved benchmark arrangements at a common visual scale](assets/benchmark-comparison.png)
 
 All complete fixed-size layouts have identical contour area, hence identical utilization. The later family-interleaved customization reduced one experimental measure of close same-family pairs from 13 in the archived Collision layout and 23 in GoNesting to 10; a 40 mm regional family-divergence descriptor fell from 0.387 and 0.445 respectively to 0.276. GoNesting had better coarse six-cell occupied-area balance than that custom variant. These metrics describe trade-offs, not universal aesthetic quality.
 
@@ -55,4 +56,3 @@ This is a specific 2D geometric optimization workflow, not a generalized online 
 ## Technology and attribution
 
 Geometry and independent validation use Python, Shapely and NumPy; vector export uses SVG and `ezdxf`. The interactive reconstruction uses [Three.js](https://threejs.org/) under MIT terms. The fixed-inventory research benchmark uses [COMPAS Nest / OpenNest](https://github.com/petrasvestartas/compas_nest); the clearly separated family-guided modification builds on that existing engine. [GoNesting](https://gonesting.com/) was evaluated as a commercial comparison, not developed by this project. No commercial engine code is included. See [third-party notices](THIRD_PARTY_NOTICES.md).
-
