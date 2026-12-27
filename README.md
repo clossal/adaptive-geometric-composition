@@ -1,4 +1,4 @@
-# Adaptive Geometric Composition
+# Cookie Nesting and Geometry Validation
 
 ![Final adaptive composition in the illustrative 3D presentation](assets/cover.png)
 
